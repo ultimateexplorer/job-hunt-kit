@@ -1,0 +1,25 @@
+# Made-up example cover letter for examples/nurse/posting.txt. Build: python tools/build.py examples/nurse/letter.yaml
+type: letter
+output: Jordan Rivera - Cover Letter (example)
+from: examples/nurse/resume.yaml
+date: December 14, 2026
+to:
+  - Hiring Team, Progressive Care Unit
+  - Example Health System
+greeting: Dear Hiring Team,
+paragraphs:
+  - >-
+    I am applying for the Registered Nurse position on your Progressive Care Unit. For the past six years I have
+    worked on a 32-bed telemetry unit, where I care for four to five monitored patients a shift and relieve as
+    charge nurse about once a week.
+  - >-
+    Much of my work is noticing small changes early. I read cardiac rhythms through the shift, and when a patient
+    starts to slip I escalate to the rapid response team rather than wait for the next assessment. As charge nurse
+    I also balance assignments and bed flow, which has taught me to keep the whole unit in view.
+  - >-
+    I also enjoy teaching. I have precepted eight new graduate nurses, and I led our unit's fall prevention
+    workgroup, where we introduced hourly rounding checklists and bed alarm audits.
+  - >-
+    I hold an Colorado multistate RN license, BLS, ACLS and CMSRN certification, and I am available for night
+    shifts. Thank you for considering my application; I would welcome the chance to talk.
+closing: Sincerely,

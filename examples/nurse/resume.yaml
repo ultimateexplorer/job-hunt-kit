@@ -1,0 +1,71 @@
+# A made-up example. Jordan Rivera is not a real person; every employer and number here is invented.
+# Copy the shape, not the content. The format is explained in docs/resume-files.md.
+
+output: Jordan Rivera - Resume (example)
+max_pages: 2
+style:
+  font: Arial        # Arial, Calibri or Georgia; Arial works on every computer
+  size: 10.5
+  accent: 1F3A5F     # color of the name and headings (hex)
+  paper: letter      # letter (US) or a4
+
+name: Jordan Rivera, BSN, RN
+headline: Registered Nurse  |  Medical-Surgical & Telemetry  |  Charge Nurse
+contact:
+  - Denver, CO
+  - (555) 555-0142
+  - jordan.rivera@example.com
+  - linkedin.com/in/example-jordan-rivera
+
+sections:
+  - title: Professional Summary
+    text: >-
+      Registered nurse with 9 years of acute care experience on medical-surgical and telemetry units, including 3
+      years as a relief charge nurse on a 32-bed unit. Experienced with cardiac monitoring, post-operative care,
+      and patient and family education. Precepted new graduate nurses and led the unit's fall prevention workgroup.
+
+  - title: Licenses & Certifications
+    items:
+      - Registered Nurse, Colorado Board of Nursing (active; multistate compact license)
+      - Basic Life Support (BLS) and Advanced Cardiovascular Life Support (ACLS), American Heart Association
+      - Medical-Surgical Registered Nurse Certification (CMSRN), MSNCB
+
+  - title: Core Skills
+    items:
+      - label: Clinical
+        text: Telemetry and cardiac rhythm interpretation, post-operative care, wound care, IV therapy, sepsis screening
+      - label: Leadership
+        text: Charge nurse duties, staffing and patient assignments, precepting, rapid response participation
+      - label: Systems
+        text: Epic (documentation and medication administration), Pyxis, Alaris pumps
+
+  - title: Professional Experience
+    jobs:
+      - employer: Example Regional Medical Center
+        location: Denver, CO
+        roles:
+          - title: Registered Nurse, Telemetry (Relief Charge Nurse)
+            dates: Jun 2019 - Present
+            bullets:
+              - Care for 4 to 5 telemetry patients per shift, interpreting cardiac rhythms and escalating changes to
+                the rapid response team.
+              - label: Charge nurse
+                text: Lead the 32-bed unit about one shift a week, making patient assignments and handling admissions,
+                  transfers and bed flow with the house supervisor.
+              - label: Fall prevention
+                text: Led the unit's fall prevention workgroup; we introduced hourly rounding checklists and bed alarm
+                  audits, and the unit's falls dropped over the following year (unit quality report).
+              - Precepted 8 new graduate nurses through their orientation.
+      - employer: Example Community Hospital
+        location: Colorado Springs, CO
+        roles:
+          - title: Registered Nurse, Medical-Surgical
+            dates: Aug 2016 - May 2019
+            bullets:
+              - Cared for 5 to 6 adult medical-surgical patients per shift, including post-operative orthopedic and
+                general surgery patients.
+              - Taught patients and families about discharge medications and wound care, using teach-back.
+
+  - title: Education
+    items:
+      - Bachelor of Science in Nursing (BSN), Example State University, 2016

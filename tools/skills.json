@@ -1,0 +1,1418 @@
+{
+  "_about": "Skill taxonomy for ats_check.py. Each canonical skill lists the phrases that count as the same skill (like Greenhouse Talent Matching, where several resume terms map to one calibrated skill, and Workday Skills Cloud). kind: hard (tools, methods), soft (ways of working), domain (industries, platforms the employer cares about). Add entries when a posting uses a term the checker misses. It ships with technology, healthcare and nursing, education, sales, finance and general business skills; agents should add the user's own field as postings show its terms. Matching is case-insensitive on whole words.",
+  "skills": {
+    "Python": {
+      "kind": "hard",
+      "aliases": [
+        "python"
+      ]
+    },
+    "JavaScript": {
+      "kind": "hard",
+      "aliases": [
+        "javascript",
+        "js",
+        "node.js",
+        "nodejs"
+      ]
+    },
+    "TypeScript": {
+      "kind": "hard",
+      "aliases": [
+        "typescript"
+      ]
+    },
+    "C#": {
+      "kind": "hard",
+      "aliases": [
+        "c#",
+        "c-sharp",
+        ".net",
+        "dotnet",
+        "asp.net"
+      ]
+    },
+    "Java": {
+      "kind": "hard",
+      "aliases": [
+        "java"
+      ]
+    },
+    "SQL": {
+      "kind": "hard",
+      "aliases": [
+        "sql",
+        "t-sql",
+        "tsql"
+      ]
+    },
+    "R": {
+      "kind": "hard",
+      "aliases": [
+        "r language",
+        "r programming"
+      ]
+    },
+    "React": {
+      "kind": "hard",
+      "aliases": [
+        "react",
+        "react.js",
+        "reactjs"
+      ]
+    },
+    "Next.js": {
+      "kind": "hard",
+      "aliases": [
+        "next.js",
+        "nextjs"
+      ]
+    },
+    "FastAPI": {
+      "kind": "hard",
+      "aliases": [
+        "fastapi"
+      ]
+    },
+    "REST APIs": {
+      "kind": "hard",
+      "aliases": [
+        "rest",
+        "rest api",
+        "rest apis",
+        "restful",
+        "api integrations",
+        "api integration",
+        "apis",
+        "api"
+      ]
+    },
+    "GraphQL": {
+      "kind": "hard",
+      "aliases": [
+        "graphql"
+      ]
+    },
+    "Microservices": {
+      "kind": "hard",
+      "aliases": [
+        "microservices",
+        "microservice"
+      ]
+    },
+    "Full-stack development": {
+      "kind": "hard",
+      "aliases": [
+        "full-stack",
+        "full stack",
+        "fullstack"
+      ]
+    },
+    "Scripting": {
+      "kind": "hard",
+      "aliases": [
+        "scripting",
+        "scripts"
+      ]
+    },
+    "Webhooks": {
+      "kind": "hard",
+      "aliases": [
+        "webhooks",
+        "webhook"
+      ]
+    },
+    "Large language models": {
+      "kind": "hard",
+      "aliases": [
+        "llm",
+        "llms",
+        "large language model",
+        "large language models",
+        "generative ai",
+        "genai",
+        "gen ai"
+      ]
+    },
+    "Prompt engineering": {
+      "kind": "hard",
+      "aliases": [
+        "prompt engineering",
+        "prompting",
+        "prompt design",
+        "system prompts",
+        "prompt libraries",
+        "prompt management"
+      ]
+    },
+    "Context engineering": {
+      "kind": "hard",
+      "aliases": [
+        "context engineering",
+        "context windows",
+        "context window",
+        "long-context",
+        "long context"
+      ]
+    },
+    "RAG": {
+      "kind": "hard",
+      "aliases": [
+        "rag",
+        "retrieval-augmented generation",
+        "retrieval augmented generation",
+        "grounding",
+        "source-grounding",
+        "knowledge-grounding"
+      ]
+    },
+    "Embeddings": {
+      "kind": "hard",
+      "aliases": [
+        "embeddings",
+        "embedding"
+      ]
+    },
+    "Vector search": {
+      "kind": "hard",
+      "aliases": [
+        "vector search",
+        "vector database",
+        "vector databases",
+        "vector db",
+        "semantic search",
+        "pinecone",
+        "chroma",
+        "azure ai search"
+      ]
+    },
+    "AI agents": {
+      "kind": "hard",
+      "aliases": [
+        "ai agents",
+        "agents",
+        "agent",
+        "agentic",
+        "agentic ai",
+        "agentic workflows",
+        "agentic applications",
+        "agent design",
+        "autonomous agents",
+        "sub-agents",
+        "subagents"
+      ]
+    },
+    "Multi-agent systems": {
+      "kind": "hard",
+      "aliases": [
+        "multi-agent",
+        "multi agent",
+        "agent orchestration",
+        "orchestration"
+      ]
+    },
+    "Tool calling": {
+      "kind": "hard",
+      "aliases": [
+        "tool calling",
+        "tool use",
+        "function calling",
+        "tool-calling",
+        "tool execution"
+      ]
+    },
+    "Structured outputs": {
+      "kind": "hard",
+      "aliases": [
+        "structured outputs",
+        "structured output",
+        "output schemas",
+        "json schema"
+      ]
+    },
+    "Model Context Protocol (MCP)": {
+      "kind": "hard",
+      "aliases": [
+        "mcp",
+        "model context protocol",
+        "mcp servers",
+        "mcp server"
+      ]
+    },
+    "Human-in-the-loop": {
+      "kind": "hard",
+      "aliases": [
+        "human-in-the-loop",
+        "human in the loop",
+        "approval gates",
+        "human review",
+        "human oversight",
+        "human approval"
+      ]
+    },
+    "LLM evaluation": {
+      "kind": "hard",
+      "aliases": [
+        "evaluation",
+        "evaluations",
+        "evals",
+        "eval",
+        "evaluation frameworks",
+        "evaluation framework",
+        "eval harness",
+        "eval harnesses",
+        "llm-as-a-judge",
+        "golden set",
+        "golden sets",
+        "regression testing",
+        "test sets",
+        "model evaluation"
+      ]
+    },
+    "Fine-tuning": {
+      "kind": "hard",
+      "aliases": [
+        "fine-tuning",
+        "fine tuning",
+        "fine-tuned",
+        "qlora",
+        "lora"
+      ]
+    },
+    "Responsible AI": {
+      "kind": "hard",
+      "aliases": [
+        "responsible ai",
+        "ai safety",
+        "hallucination",
+        "hallucinations",
+        "guardrails",
+        "safety review",
+        "prompt injection"
+      ]
+    },
+    "Observability": {
+      "kind": "hard",
+      "aliases": [
+        "observability",
+        "opentelemetry",
+        "distributed tracing",
+        "application monitoring",
+        "apm",
+        "log aggregation"
+      ]
+    },
+    "Cost optimization": {
+      "kind": "hard",
+      "aliases": [
+        "cost optimization",
+        "cost efficiency",
+        "token usage",
+        "cost per request",
+        "cost"
+      ]
+    },
+    "Machine learning": {
+      "kind": "hard",
+      "aliases": [
+        "machine learning",
+        "ml",
+        "mlops",
+        "pytorch",
+        "tensorflow",
+        "prediction models"
+      ]
+    },
+    "Claude": {
+      "kind": "hard",
+      "aliases": [
+        "claude",
+        "anthropic api",
+        "claude models",
+        "anthropic"
+      ]
+    },
+    "Claude Code": {
+      "kind": "hard",
+      "aliases": [
+        "claude code"
+      ]
+    },
+    "AI coding assistants": {
+      "kind": "hard",
+      "aliases": [
+        "ai coding assistants",
+        "ai coding agents",
+        "ai coding assistant",
+        "github copilot",
+        "codex",
+        "ai-native development",
+        "ai-native"
+      ]
+    },
+    "OpenAI / Azure OpenAI": {
+      "kind": "hard",
+      "aliases": [
+        "openai",
+        "azure openai",
+        "gpt"
+      ]
+    },
+    "Gemini": {
+      "kind": "hard",
+      "aliases": [
+        "gemini"
+      ]
+    },
+    "LangChain": {
+      "kind": "hard",
+      "aliases": [
+        "langchain"
+      ]
+    },
+    "LangGraph": {
+      "kind": "hard",
+      "aliases": [
+        "langgraph"
+      ]
+    },
+    "LlamaIndex": {
+      "kind": "hard",
+      "aliases": [
+        "llamaindex"
+      ]
+    },
+    "Semantic Kernel / Agent Framework": {
+      "kind": "hard",
+      "aliases": [
+        "semantic kernel",
+        "microsoft agent framework",
+        "agent framework"
+      ]
+    },
+    "Microsoft Copilot Studio": {
+      "kind": "hard",
+      "aliases": [
+        "copilot studio"
+      ]
+    },
+    "Azure AI Foundry": {
+      "kind": "hard",
+      "aliases": [
+        "azure ai foundry",
+        "ai foundry",
+        "foundry"
+      ]
+    },
+    "Power Automate": {
+      "kind": "hard",
+      "aliases": [
+        "power automate"
+      ]
+    },
+    "Power BI": {
+      "kind": "hard",
+      "aliases": [
+        "power bi"
+      ]
+    },
+    "Ollama / local models": {
+      "kind": "hard",
+      "aliases": [
+        "ollama",
+        "lm studio",
+        "open-weight",
+        "on-prem inference"
+      ]
+    },
+    "Microsoft Azure": {
+      "kind": "hard",
+      "aliases": [
+        "azure",
+        "microsoft azure",
+        "azure app service",
+        "azure synapse",
+        "azure data factory",
+        "azure sql"
+      ]
+    },
+    "AWS": {
+      "kind": "hard",
+      "aliases": [
+        "aws",
+        "amazon web services",
+        "sagemaker",
+        "bedrock",
+        "lambda"
+      ]
+    },
+    "Google Cloud": {
+      "kind": "hard",
+      "aliases": [
+        "gcp",
+        "google cloud",
+        "vertex ai"
+      ]
+    },
+    "Cloud platforms": {
+      "kind": "hard",
+      "aliases": [
+        "cloud",
+        "cloud-native",
+        "cloud native",
+        "cloud platforms",
+        "cloud deployment"
+      ]
+    },
+    "Docker": {
+      "kind": "hard",
+      "aliases": [
+        "docker",
+        "containers",
+        "containerized"
+      ]
+    },
+    "Kubernetes": {
+      "kind": "hard",
+      "aliases": [
+        "kubernetes",
+        "k8s",
+        "helm"
+      ]
+    },
+    "Infrastructure as code": {
+      "kind": "hard",
+      "aliases": [
+        "infrastructure-as-code",
+        "infrastructure as code",
+        "iac",
+        "terraform",
+        "bicep"
+      ]
+    },
+    "CI/CD": {
+      "kind": "hard",
+      "aliases": [
+        "ci/cd",
+        "ci",
+        "cd",
+        "continuous integration",
+        "github actions",
+        "pipelines",
+        "deployment configurations"
+      ]
+    },
+    "Git / version control": {
+      "kind": "hard",
+      "aliases": [
+        "git",
+        "version control",
+        "github",
+        "branching"
+      ]
+    },
+    "Testing": {
+      "kind": "hard",
+      "aliases": [
+        "testing",
+        "unit tests",
+        "integration tests",
+        "test cases",
+        "tdd",
+        "playwright",
+        "contract tests"
+      ]
+    },
+    "Security engineering": {
+      "kind": "hard",
+      "aliases": [
+        "security",
+        "authentication",
+        "authorization",
+        "oauth",
+        "entra id",
+        "secrets management",
+        "access controls",
+        "role-based permissions",
+        "rbac",
+        "least-privilege",
+        "identity and access",
+        "identity systems",
+        "secret scrubbing"
+      ]
+    },
+    "SDLC": {
+      "kind": "hard",
+      "aliases": [
+        "sdlc",
+        "software development lifecycle",
+        "code review",
+        "issue management",
+        "engineering practices"
+      ]
+    },
+    "Data platforms": {
+      "kind": "hard",
+      "aliases": [
+        "data platforms",
+        "data platform",
+        "data warehouse",
+        "data warehousing",
+        "snowflake",
+        "databricks",
+        "microsoft fabric",
+        "synapse"
+      ]
+    },
+    "ETL / data pipelines": {
+      "kind": "hard",
+      "aliases": [
+        "etl",
+        "elt",
+        "data pipelines",
+        "data pipeline",
+        "data integration",
+        "ssis",
+        "data factory",
+        "data ingestion",
+        "document ingestion"
+      ]
+    },
+    "Semantic modeling": {
+      "kind": "hard",
+      "aliases": [
+        "semantic model",
+        "semantic models",
+        "semantic layer",
+        "semantic modeling",
+        "ssas"
+      ]
+    },
+    "Enterprise integration": {
+      "kind": "hard",
+      "aliases": [
+        "enterprise integrations",
+        "enterprise integration",
+        "systems integration",
+        "integrations",
+        "connectors",
+        "custom connectors",
+        "integration services"
+      ]
+    },
+    "Workflow automation": {
+      "kind": "hard",
+      "aliases": [
+        "workflow automation",
+        "automation",
+        "automations",
+        "intelligent automations",
+        "workflows"
+      ]
+    },
+    "ServiceNow": {
+      "kind": "domain",
+      "aliases": [
+        "servicenow",
+        "now assist",
+        "integrationhub",
+        "flow designer",
+        "cmdb",
+        "itsm",
+        "hrsd"
+      ]
+    },
+    "Jira / Confluence": {
+      "kind": "domain",
+      "aliases": [
+        "jira",
+        "confluence"
+      ]
+    },
+    "Smartsheet": {
+      "kind": "domain",
+      "aliases": [
+        "smartsheet"
+      ]
+    },
+    "Salesforce": {
+      "kind": "domain",
+      "aliases": [
+        "salesforce"
+      ]
+    },
+    "Zendesk": {
+      "kind": "domain",
+      "aliases": [
+        "zendesk"
+      ]
+    },
+    "Financial services": {
+      "kind": "domain",
+      "aliases": [
+        "financial services",
+        "banking",
+        "finance"
+      ]
+    },
+    "Healthcare": {
+      "kind": "domain",
+      "aliases": [
+        "healthcare",
+        "health care",
+        "hipaa"
+      ]
+    },
+    "Regulated industries": {
+      "kind": "domain",
+      "aliases": [
+        "regulated industries",
+        "regulated",
+        "compliance",
+        "coppa"
+      ]
+    },
+    "Customer-facing delivery": {
+      "kind": "soft",
+      "aliases": [
+        "customer-facing",
+        "client-facing",
+        "customer facing",
+        "work directly with customers",
+        "customer teams",
+        "customer engagements",
+        "customer environments",
+        "customers",
+        "with customers",
+        "customer training",
+        "customer requirements"
+      ]
+    },
+    "Consulting / professional services": {
+      "kind": "soft",
+      "aliases": [
+        "consulting",
+        "consultant",
+        "professional services",
+        "technical consultant",
+        "solutions architect",
+        "solutions architecture",
+        "sales engineer",
+        "pre-sales",
+        "presales"
+      ]
+    },
+    "Discovery & requirements": {
+      "kind": "soft",
+      "aliases": [
+        "discovery",
+        "requirements",
+        "business requirements",
+        "scoping",
+        "scope engagements"
+      ]
+    },
+    "Workshops & training": {
+      "kind": "soft",
+      "aliases": [
+        "workshops",
+        "workshop",
+        "training",
+        "enablement",
+        "labs",
+        "working sessions",
+        "sessions"
+      ]
+    },
+    "Demos & proofs of concept": {
+      "kind": "soft",
+      "aliases": [
+        "demos",
+        "demo",
+        "demonstrations",
+        "proof of concept",
+        "proofs of concept",
+        "poc",
+        "prototypes",
+        "prototype",
+        "prototyping",
+        "proof-of-value",
+        "pilots",
+        "pilot"
+      ]
+    },
+    "Production rollout": {
+      "kind": "soft",
+      "aliases": [
+        "production",
+        "production-ready",
+        "production rollouts",
+        "deployment",
+        "deploy",
+        "shipped",
+        "ship"
+      ]
+    },
+    "Stakeholder communication": {
+      "kind": "soft",
+      "aliases": [
+        "communication",
+        "communicate",
+        "stakeholders",
+        "stakeholder",
+        "business stakeholders",
+        "engineering leadership"
+      ]
+    },
+    "Leadership & mentoring": {
+      "kind": "soft",
+      "aliases": [
+        "leadership",
+        "led",
+        "lead",
+        "mentoring",
+        "mentor",
+        "coaching"
+      ]
+    },
+    "Adoption & change management": {
+      "kind": "soft",
+      "aliases": [
+        "adoption",
+        "adoption programs",
+        "organizational change",
+        "change management",
+        "developer productivity",
+        "developer experience"
+      ]
+    },
+    "Product feedback": {
+      "kind": "soft",
+      "aliases": [
+        "product feedback",
+        "feed them back",
+        "feedback"
+      ]
+    },
+    "Documentation": {
+      "kind": "soft",
+      "aliases": [
+        "documentation",
+        "playbooks",
+        "specs",
+        "reference architectures",
+        "technical documentation"
+      ]
+    },
+    "Troubleshooting": {
+      "kind": "soft",
+      "aliases": [
+        "troubleshooting",
+        "troubleshoot",
+        "diagnose",
+        "debugging"
+      ]
+    },
+    "Ambiguity & autonomy": {
+      "kind": "soft",
+      "aliases": [
+        "ambiguity",
+        "high agency",
+        "autonomously",
+        "fast-moving"
+      ]
+    },
+    "vLLM / SGLang (inference servers)": {
+      "kind": "hard",
+      "aliases": [
+        "vllm",
+        "sglang",
+        "tgi",
+        "text generation inference",
+        "triton inference server",
+        "tensorrt-llm"
+      ]
+    },
+    "Developer relations": {
+      "kind": "soft",
+      "aliases": [
+        "developer relations",
+        "developer advocacy",
+        "developer advocate",
+        "devrel"
+      ]
+    },
+    "Open-source contributions": {
+      "kind": "soft",
+      "aliases": [
+        "open source contributions",
+        "open-source contributions",
+        "opensource engagement",
+        "open source engagement",
+        "contribute upstream",
+        "upstream contributions"
+      ]
+    },
+    "Live coding & hackathons": {
+      "kind": "soft",
+      "aliases": [
+        "livecoding",
+        "live coding",
+        "live-coding",
+        "hackathon",
+        "hackathons"
+      ]
+    },
+    "Go (Golang)": {
+      "kind": "hard",
+      "aliases": [
+        "golang"
+      ]
+    },
+    "Registered nurse license": {
+      "kind": "hard",
+      "aliases": [
+        "registered nurse",
+        "rn license",
+        "rn licensure",
+        "nurse licensure compact",
+        "multistate license",
+        "compact license"
+      ]
+    },
+    "Nurse practitioner": {
+      "kind": "hard",
+      "aliases": [
+        "nurse practitioner",
+        "np",
+        "aprn",
+        "fnp"
+      ]
+    },
+    "BLS": {
+      "kind": "hard",
+      "aliases": [
+        "bls",
+        "basic life support"
+      ]
+    },
+    "ACLS": {
+      "kind": "hard",
+      "aliases": [
+        "acls",
+        "advanced cardiovascular life support",
+        "advanced cardiac life support"
+      ]
+    },
+    "PALS": {
+      "kind": "hard",
+      "aliases": [
+        "pals",
+        "pediatric advanced life support"
+      ]
+    },
+    "NIH Stroke Scale": {
+      "kind": "hard",
+      "aliases": [
+        "nihss",
+        "nih stroke scale"
+      ]
+    },
+    "Specialty nursing certification": {
+      "kind": "hard",
+      "aliases": [
+        "ccrn",
+        "pccn",
+        "cmsrn",
+        "cen",
+        "ocn",
+        "cnor",
+        "rnc-ob",
+        "cpn"
+      ]
+    },
+    "Telemetry / cardiac monitoring": {
+      "kind": "hard",
+      "aliases": [
+        "telemetry",
+        "cardiac monitoring",
+        "rhythm interpretation",
+        "ekg",
+        "ecg",
+        "cardiac rhythm"
+      ]
+    },
+    "Critical care": {
+      "kind": "hard",
+      "aliases": [
+        "icu",
+        "intensive care",
+        "critical care"
+      ]
+    },
+    "Progressive care": {
+      "kind": "hard",
+      "aliases": [
+        "progressive care",
+        "pcu",
+        "step-down",
+        "stepdown"
+      ]
+    },
+    "Medical-surgical nursing": {
+      "kind": "hard",
+      "aliases": [
+        "medical-surgical",
+        "med-surg",
+        "med/surg"
+      ]
+    },
+    "Emergency nursing": {
+      "kind": "hard",
+      "aliases": [
+        "emergency department",
+        "emergency room",
+        "er nursing",
+        "ed nursing",
+        "trauma"
+      ]
+    },
+    "Patient assessment": {
+      "kind": "hard",
+      "aliases": [
+        "patient assessment",
+        "nursing assessment",
+        "assess patients",
+        "assess, plan",
+        "head-to-toe"
+      ]
+    },
+    "Care planning": {
+      "kind": "hard",
+      "aliases": [
+        "care plan",
+        "care planning",
+        "plan of care",
+        "nursing process"
+      ]
+    },
+    "Medication administration": {
+      "kind": "hard",
+      "aliases": [
+        "medication administration",
+        "administer medications",
+        "med pass",
+        "iv therapy",
+        "iv medications",
+        "infusion"
+      ]
+    },
+    "Patient education": {
+      "kind": "soft",
+      "aliases": [
+        "patient education",
+        "educate patients",
+        "patient and family education",
+        "teach-back",
+        "discharge teaching",
+        "discharge plan"
+      ]
+    },
+    "Rapid response": {
+      "kind": "hard",
+      "aliases": [
+        "rapid response",
+        "code blue",
+        "early warning",
+        "recognize deterioration",
+        "sepsis"
+      ]
+    },
+    "Charge nurse": {
+      "kind": "hard",
+      "aliases": [
+        "charge nurse",
+        "relief charge"
+      ]
+    },
+    "Precepting": {
+      "kind": "soft",
+      "aliases": [
+        "preceptor",
+        "precepting",
+        "precepted",
+        "orientation of new"
+      ]
+    },
+    "Evidence-based practice": {
+      "kind": "hard",
+      "aliases": [
+        "evidence-based practice",
+        "evidence based practice",
+        "ebp"
+      ]
+    },
+    "Infection control": {
+      "kind": "hard",
+      "aliases": [
+        "infection control",
+        "infection prevention",
+        "isolation precautions"
+      ]
+    },
+    "Electronic health records": {
+      "kind": "hard",
+      "aliases": [
+        "epic",
+        "cerner",
+        "meditech",
+        "ehr",
+        "electronic health record",
+        "electronic medical record",
+        "emr"
+      ]
+    },
+    "HIPAA": {
+      "kind": "hard",
+      "aliases": [
+        "hipaa",
+        "patient privacy",
+        "phi"
+      ]
+    },
+    "Interdisciplinary teamwork": {
+      "kind": "soft",
+      "aliases": [
+        "interdisciplinary",
+        "multidisciplinary",
+        "care team",
+        "collaborate with physicians",
+        "work with physicians"
+      ]
+    },
+    "Wound care": {
+      "kind": "hard",
+      "aliases": [
+        "wound care",
+        "wound management"
+      ]
+    },
+    "Bachelor of Science in Nursing": {
+      "kind": "hard",
+      "aliases": [
+        "bsn",
+        "bachelor of science in nursing"
+      ]
+    },
+    "Teaching license": {
+      "kind": "hard",
+      "aliases": [
+        "teaching license",
+        "teaching credential",
+        "teacher certification",
+        "state certification to teach"
+      ]
+    },
+    "Lesson planning": {
+      "kind": "hard",
+      "aliases": [
+        "lesson plan",
+        "lesson planning",
+        "curriculum planning",
+        "unit plans"
+      ]
+    },
+    "Curriculum development": {
+      "kind": "hard",
+      "aliases": [
+        "curriculum development",
+        "curriculum design",
+        "instructional design"
+      ]
+    },
+    "Classroom management": {
+      "kind": "soft",
+      "aliases": [
+        "classroom management",
+        "behavior management"
+      ]
+    },
+    "Differentiated instruction": {
+      "kind": "hard",
+      "aliases": [
+        "differentiated instruction",
+        "differentiation",
+        "iep",
+        "504 plan",
+        "special education"
+      ]
+    },
+    "Student assessment": {
+      "kind": "hard",
+      "aliases": [
+        "student assessment",
+        "formative assessment",
+        "summative assessment",
+        "grading"
+      ]
+    },
+    "B2B sales": {
+      "kind": "hard",
+      "aliases": [
+        "b2b sales",
+        "enterprise sales",
+        "account executive",
+        "closing deals",
+        "new business"
+      ]
+    },
+    "Pipeline management": {
+      "kind": "hard",
+      "aliases": [
+        "pipeline management",
+        "sales pipeline",
+        "forecasting",
+        "quota"
+      ]
+    },
+    "Account management": {
+      "kind": "hard",
+      "aliases": [
+        "account management",
+        "account manager",
+        "customer success",
+        "renewals",
+        "upsell"
+      ]
+    },
+    "CRM": {
+      "kind": "hard",
+      "aliases": [
+        "crm",
+        "hubspot",
+        "salesforce crm",
+        "dynamics 365"
+      ]
+    },
+    "Prospecting": {
+      "kind": "hard",
+      "aliases": [
+        "prospecting",
+        "lead generation",
+        "outbound",
+        "cold calling"
+      ]
+    },
+    "Negotiation": {
+      "kind": "soft",
+      "aliases": [
+        "negotiation",
+        "negotiating",
+        "negotiate"
+      ]
+    },
+    "Customer service": {
+      "kind": "soft",
+      "aliases": [
+        "customer service",
+        "customer support",
+        "client service",
+        "customer experience"
+      ]
+    },
+    "Financial reporting": {
+      "kind": "hard",
+      "aliases": [
+        "financial reporting",
+        "financial statements",
+        "month-end close",
+        "month end close",
+        "gaap",
+        "ifrs"
+      ]
+    },
+    "Financial analysis": {
+      "kind": "hard",
+      "aliases": [
+        "financial analysis",
+        "fp&a",
+        "financial modeling",
+        "budgeting",
+        "variance analysis"
+      ]
+    },
+    "Accounting": {
+      "kind": "hard",
+      "aliases": [
+        "accounting",
+        "accounts payable",
+        "accounts receivable",
+        "general ledger",
+        "reconciliation",
+        "reconciliations"
+      ]
+    },
+    "CPA": {
+      "kind": "hard",
+      "aliases": [
+        "cpa",
+        "certified public accountant"
+      ]
+    },
+    "Excel": {
+      "kind": "hard",
+      "aliases": [
+        "excel",
+        "pivot tables",
+        "vlookup",
+        "xlookup",
+        "spreadsheets"
+      ]
+    },
+    "ERP systems": {
+      "kind": "hard",
+      "aliases": [
+        "erp",
+        "sap",
+        "oracle financials",
+        "netsuite",
+        "workday financials",
+        "quickbooks"
+      ]
+    },
+    "Audit": {
+      "kind": "hard",
+      "aliases": [
+        "audit",
+        "auditing",
+        "internal controls",
+        "sox"
+      ]
+    },
+    "Project management": {
+      "kind": "hard",
+      "aliases": [
+        "project management",
+        "project manager",
+        "pmp",
+        "project plan",
+        "gantt"
+      ]
+    },
+    "Agile / Scrum": {
+      "kind": "hard",
+      "aliases": [
+        "agile",
+        "scrum",
+        "kanban",
+        "sprint"
+      ]
+    },
+    "Process improvement": {
+      "kind": "hard",
+      "aliases": [
+        "process improvement",
+        "lean",
+        "six sigma",
+        "continuous improvement",
+        "kaizen"
+      ]
+    },
+    "Data analysis": {
+      "kind": "hard",
+      "aliases": [
+        "data analysis",
+        "analytics",
+        "dashboards",
+        "reporting",
+        "kpis",
+        "kpi"
+      ]
+    },
+    "Budget management": {
+      "kind": "hard",
+      "aliases": [
+        "budget management",
+        "manage budgets",
+        "p&l",
+        "cost control"
+      ]
+    },
+    "Vendor management": {
+      "kind": "hard",
+      "aliases": [
+        "vendor management",
+        "supplier management",
+        "procurement",
+        "purchasing"
+      ]
+    },
+    "Supply chain & logistics": {
+      "kind": "hard",
+      "aliases": [
+        "supply chain",
+        "logistics",
+        "inventory management",
+        "warehouse",
+        "shipping"
+      ]
+    },
+    "Safety & compliance": {
+      "kind": "hard",
+      "aliases": [
+        "osha",
+        "safety compliance",
+        "workplace safety",
+        "regulatory compliance",
+        "compliance"
+      ]
+    },
+    "Scheduling": {
+      "kind": "hard",
+      "aliases": [
+        "scheduling",
+        "staffing",
+        "shift planning",
+        "rostering"
+      ]
+    },
+    "People management": {
+      "kind": "soft",
+      "aliases": [
+        "people management",
+        "manage a team",
+        "direct reports",
+        "supervise",
+        "supervisor",
+        "hiring and training"
+      ]
+    },
+    "Written communication": {
+      "kind": "soft",
+      "aliases": [
+        "written communication",
+        "writing skills",
+        "report writing",
+        "documentation skills"
+      ]
+    },
+    "Microsoft Office": {
+      "kind": "hard",
+      "aliases": [
+        "microsoft office",
+        "ms office",
+        "word",
+        "powerpoint",
+        "outlook"
+      ]
+    },
+    "Bilingual": {
+      "kind": "soft",
+      "aliases": [
+        "bilingual",
+        "spanish",
+        "fluent in"
+      ]
+    }
+  }
+}

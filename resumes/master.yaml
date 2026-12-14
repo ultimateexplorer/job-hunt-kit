@@ -1,0 +1,26 @@
+# The master resume: everything true, before tailoring. The agent fills this in during onboarding.
+# Format: docs/resume-files.md. Full example: examples/nurse/resume.yaml.
+# Build: python tools/build.py resumes/master.yaml
+
+output: Firstname Lastname - Resume
+max_pages: 2
+
+name: Firstname Lastname
+headline: ""
+contact:
+  - City, ST
+  - (555) 555-0100
+  - name@example.com
+
+sections:
+  - title: Professional Summary
+    text: ""
+
+  - title: Skills
+    items: []
+
+  - title: Professional Experience
+    jobs: []
+
+  - title: Education
+    items: []
